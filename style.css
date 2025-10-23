@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    height: 100vh;
+    margin: 0;
+}
+
+
+body{
+    height: 100%;
+    display: grid;
+    place-items: center;
+    background-color: var(--Off-Black);
+}
+
+:root {
+    --Green: hsl(75, 94%, 57%);
+    --White: hsl(0, 0%, 100%);
+    --Grey: hsl(0, 0%, 20%);
+    --Dark-Grey: hsl(0, 0%, 12%);
+    --Off-Black: hsl(0, 0%, 8%);
+}
+.container{
+    width: 400px;
+    text-align: center;
+    align-items: center;
+}
+
+
+.avatar-img{
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    margin-top: 50px;
+
+}
+.profile{
+    height: 550px;
+    background-color: var(--Dark-Grey);
+    border-radius: 10px;
+}
+
+#profile-links{
+    list-style-type: none;
+}
+
+
+.link {
+    text-decoration: none;
+    background-color: var(--Grey);
+    width: 300px;
+    height: 40px;
+    text-align: center;
+    vertical-align: center ;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    color: var(--White);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+a{
+    text-decoration: none;
+    color: var(--White);
+}
+.link:hover{
+    background-color: var(--Green);
+}
+
+
+
+#user-name{
+    color: var(--White);
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+#user-location{
+    color: var(--Green);
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+#job-title{
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+    color: var(--White);
+}
+
